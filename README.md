@@ -49,6 +49,58 @@ Apresente achados, suporte e pendências para revisão humana.
 
 Em outros ambientes, forneça o conteúdo de `SKILL.md` e de `references/criterios.md` como instruções da tarefa. A forma de carregar arquivos depende do ambiente; este repositório não certifica compatibilidade com todas as plataformas.
 
+## Instalação no Claude
+
+### Claude.ai e aplicativo Claude
+
+1. Baixe o [pacote da skill v1.0.0](https://github.com/mprovensi/apoio-minutas-trabalhistas/releases/download/v1.0.0/apoio-minutas-trabalhistas.zip). Use esse arquivo ZIP diretamente, sem extraí-lo.
+2. Nas configurações do Claude, habilite **Code execution and file creation** ou **Create and edit files**, em **Settings → Capabilities**. Em contas institucionais, a disponibilidade também depende das configurações da organização.
+3. Abra **Customize → Skills**, clique em **+ → Create skill → Upload a skill** e selecione o ZIP.
+4. Confira se `apoio-minutas-trabalhistas` aparece na lista e habilite-a.
+5. Inicie uma conversa e peça o uso da skill, por exemplo:
+
+```text
+Use a skill apoio-minutas-trabalhistas para revisar apenas o tópico
+de horas extras abaixo. Confronte a minuta com as fontes fornecidas,
+indique divergências e pendências e não altere o resultado do julgamento.
+```
+
+O Claude também pode selecionar a skill quando o pedido corresponder à descrição. O recurso depende de sua disponibilidade na conta; se a opção de upload não aparecer, confira as configurações e permissões. Consulte o [guia oficial de uso de skills no Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+O pacote contém uma pasta `apoio-minutas-trabalhistas/` com `SKILL.md`, `references/criterios.md` e `LICENSE`. Ele conserva as instruções da versão 1.0.0 e não inclui a pasta `.git`. Veja também as [orientações oficiais de estrutura e empacotamento](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
+
+### Claude Code no terminal
+
+Com o Claude Code e o Git instalados, clone para a pasta de skills pessoais. Se a pasta de destino já existir, preserve suas alterações antes de atualizar.
+
+Windows, em PowerShell:
+
+```powershell
+git clone https://github.com/mprovensi/apoio-minutas-trabalhistas.git "$env:USERPROFILE/.claude/skills/apoio-minutas-trabalhistas"
+```
+
+macOS ou Linux:
+
+```bash
+git clone https://github.com/mprovensi/apoio-minutas-trabalhistas.git ~/.claude/skills/apoio-minutas-trabalhistas
+```
+
+Para restringir a instalação a um projeto, execute na raiz desse projeto:
+
+```bash
+git clone https://github.com/mprovensi/apoio-minutas-trabalhistas.git .claude/skills/apoio-minutas-trabalhistas
+```
+
+Abra uma nova sessão do Claude Code e invoque:
+
+```text
+/apoio-minutas-trabalhistas Revise o tópico abaixo com base nas fontes fornecidas, sem alterar o resultado do julgamento.
+```
+
+No Codex, a chamada usa `$apoio-minutas-trabalhistas`; no Claude Code, usa `/apoio-minutas-trabalhistas`. A instalação local no terminal é diferente do upload na conta Claude. Consulte a [documentação oficial de skills no Claude Code](https://code.claude.com/docs/en/skills).
+
+Estas instruções foram conferidas na documentação oficial em **18/11/2026**. O pacote e seus arquivos foram verificados estruturalmente; não foi realizado teste funcional em uma conta Claude.
+
 ## Como preparar um pedido
 
 1. Defina a operação: organizar fontes, elaborar um trecho ou revisar uma minuta.
