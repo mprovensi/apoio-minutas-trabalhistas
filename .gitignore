@@ -1,0 +1,15 @@
+# Arquivos locais e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+~$*
+__pycache__/
+.idea/
+.vscode/

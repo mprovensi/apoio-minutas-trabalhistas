@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Ao utilizar ou adaptar esta skill em trabalho acadêmico, cite a versão consultada."
+type: software
+title: "Apoio a minutas trabalhistas"
+authors:
+  - family-names: "Provensi"
+    given-names: "Mateus Ricardo"
+version: 1.0.0
+date-released: 2026-11-18
+license: MIT
+repository-code: "https://github.com/mprovensi/apoio-minutas-trabalhistas"
+url: "https://github.com/mprovensi/apoio-minutas-trabalhistas/tree/v1.0.0"
+abstract: "Skill textual de apoio à organização de fontes, elaboração parcial e revisão de minutas de sentenças trabalhistas, com explicitação de fontes e pendências para revisão humana. Protótipo acadêmico sem avaliação independente."
+keywords:
+  - "inteligência artificial generativa"
+  - "sentença trabalhista"
+  - "supervisão humana"
