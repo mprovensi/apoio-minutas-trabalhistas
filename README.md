@@ -4,6 +4,8 @@ Skill textual para organizar fontes, elaborar trechos e revisar minutas de sente
 
 Desenvolvida por **Mateus Ricardo Provensi** como produto complementar de monografia de pós-graduação em Direito Material e Processual do Trabalho. É um protótipo acadêmico; não possui vínculo ou homologação institucional.
 
+> **Versões:** a versão **`v1.0.0`** (referenciada na monografia) permanece preservada intacta na tag [`v1.0.0`](https://github.com/mprovensi/apoio-minutas-trabalhistas/tree/v1.0.0). A versão atual **`v1.1.0`** incorpora evoluções complementares documentadas em [CHANGELOG.md](CHANGELOG.md).
+
 ## O que é uma skill
 
 Uma skill é um conjunto de instruções reutilizáveis que orienta um modelo de linguagem. Neste projeto, o arquivo principal é [SKILL.md](SKILL.md), acompanhado dos [critérios de revisão C01–C08](references/criterios.md). Não é um programa autônomo, uma integração com o PJe ou um modelo treinado.
